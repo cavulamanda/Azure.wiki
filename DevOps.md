@@ -53,3 +53,75 @@ Step6: Enable Automated CI
 ![EnableAutomatedCI](https://github.com/cavulamanda/Azure/blob/main/Pics/Step6_EnableAutomatedCI.JPG)
 
 </details>
+
+<details>
+<summary>
+Step7: Create Variable Group
+</summary>
+
+![CreateVariableGroup](https://github.com/cavulamanda/Azure/blob/main/Pics/Step7_CreateVariableGroup.JPG)
+
+</details>
+
+<details>
+<summary>
+Step8: Create Release Pipeline
+</summary>
+
+![CreateReleasePipeline](https://github.com/cavulamanda/Azure/blob/main/Pics/Step8_CreateReleasePipeline.JPG)
+
+</details>
+
+<details>
+<summary>
+Step9: Link Variable Group
+</summary>
+
+![LinkVariableGroup](https://github.com/cavulamanda/Azure/blob/main/Pics/Step9_LinkVariableGroup.JPG)
+
+</details>
+
+<details>
+<summary>
+Step10: Map Variable to Stage
+</summary>
+
+![MapVariableToStage](https://github.com/cavulamanda/Azure/blob/main/Pics/Step10_MapVariableToStage.JPG)
+
+</details>
+
+<details>
+<summary>
+Step11: Create Pipeline Variable
+</summary>
+
+![CreatePipelineVariable](https://github.com/cavulamanda/Azure/blob/main/Pics/Step11_CreatePipelineVariable.JPG)
+
+</details>
+
+<details>
+<summary>
+Step12: Add Agent Task
+</summary>
+
+![AddAgentTask](https://github.com/cavulamanda/Azure/blob/main/Pics/Step12_AddAgentTask.JPG)
+
+</details>
+
+<details>
+<summary>
+Step13: Configure agent Task
+</summary>
+
+![ConfigureAgentTask](https://github.com/cavulamanda/Azure/blob/main/Pics/Step13_ConfigureAgentTask.JPG)
+
+</details>
+
+<details>
+<summary>
+Step14: Create Release Pipeline
+</summary>
+
+![CreateRelease](https://github.com/cavulamanda/Azure/blob/main/Pics/Step14_CreateRelease.JPG)
+
+</details>
